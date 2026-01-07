@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "981f",
+      "todo": "learn vue.js",
+      "status": true
+    },
+    {
+      "id": "25b5",
+      "todo": "excersice",
+      "status": false
+    },
+    {
+      "id": "c0d0",
+      "todo": "go to park",
+      "status": false
+    }
+  ]
+}
